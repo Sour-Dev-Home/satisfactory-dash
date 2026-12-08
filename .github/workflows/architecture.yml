@@ -141,7 +141,7 @@ jobs:
       # Phase 3 (ADR-0024): backend imports vs the model's component relationships.
       # REPORT-ONLY for now (the architect's rule): it becomes required after about a
       # week of green runs on main. The report ships in the diagrams artifact.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         if: steps.model.outputs.present == 'true'
         with:
           node-version: 22
